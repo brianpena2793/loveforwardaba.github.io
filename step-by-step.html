@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f6f0">
+<title>Step by Step | Love Forward ABA</title>
+<style>
+:root{--ink:#202d29;--muted:#545e54;--cream:#f7f6f0;--white:#fffefa;--line:#e1e3d8;--green:#193e33;--lime:#dbeb9c;--lav:#eeebfa;--radius:22px}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.5 'DM Sans',system-ui,sans-serif}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible,[tabindex]:focus-visible{outline:3px solid #7460ae;outline-offset:3px}button:disabled{cursor:default}h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.06}header{border-bottom:1px solid var(--line);background:var(--white)}.top{max-width:1280px;margin:auto;padding:15px 32px;display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;line-height:1.15}.brand small{display:block;font-size:12px;color:var(--muted);font-weight:650;margin-top:4px}.mark{background:var(--green);color:var(--lime);width:40px;height:40px;display:grid;place-items:center;border-radius:13px;font-size:22px}.frame{max-width:1280px;margin:28px auto 0;padding:0 32px 36px;display:grid;grid-template-columns:248px minmax(0,1fr);gap:26px}.sidebar{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:17px 13px;align-self:start}.side-title{font-weight:800;padding:0 9px 8px;font-size:17px}.category{margin:15px 9px 6px;font-size:11px;font-weight:850;text-transform:uppercase;letter-spacing:.11em;color:var(--muted)}.routine{border:1px solid transparent;background:transparent;text-align:left;display:flex;align-items:center;gap:8px;padding:7px 8px;width:100%;min-height:42px;line-height:1.3;border-radius:10px;font-weight:660;font-size:14px}.routine:hover{background:#f0f2e8}.routine[aria-pressed=true]{background:#e6edda;border-color:#d3dec4;color:#234334}.routine span{width:23px;text-align:center;font-size:17px}.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--green);color:#fffefa;border-radius:var(--radius);padding:24px 26px 26px;min-height:155px;display:flex;flex-direction:column;align-items:start;justify-content:center}.hero:after,.hero:before{content:'';position:absolute;border:1px solid #a9c69445;border-radius:50%;width:350px;height:350px;right:-78px;top:-98px;z-index:-1}.hero:before{width:275px;height:275px;right:-42px;top:-59px}.hero h1{font-size:clamp(31px,5vw,47px);max-width:81%;margin:7px 0 8px}.hero p{color:#e3eadf;font-size:15px;max-width:77%}.eyebrow{color:var(--lime);font-size:11px;text-transform:uppercase;letter-spacing:.13em;font-weight:850}.hero-icon{position:absolute;right:5%;top:50%;transform:translateY(-50%) rotate(-9deg);font-size:clamp(33px,6vw,68px);background:#ffffff10;border:1px solid #ffffff24;border-radius:24px;padding:3px 13px;line-height:1.3}.activity{margin-top:17px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px}.section-head, .actions, .choices-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.section-head h2,.choices-head h2{font-size:22px}.count{background:#eef1e4;border-radius:999px;padding:5px 10px;font-weight:750;font-size:12px}.grid{display:grid;grid-template-columns:repeat(var(--columns,4),minmax(0,1fr));gap:10px}.slots{margin-top:12px}.slot,.card{border-radius:14px;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:10px 5px;min-height:96px;overflow-wrap:anywhere;font-size:13px;font-weight:750;line-height:1.25}.slot{background:#f7f8f1;border:1px dashed #a6b29d;color:#4e5a4f}.slot.filled{border:1px solid #a9bd9e;background:#eef4e8;color:var(--ink)}.slot.filled:hover{background:#e3efdc}.slot.filled:disabled{opacity:1}.slot.good{border:2px solid #497358}.slot.retry{border:2px solid #ab652c;background:#fff3dd}.badge{border-radius:50%;width:25px;height:25px;display:grid;place-items:center;background:#e3e8d7;font-size:12px}.empty-text{font-weight:650;font-size:12px}.slots .art{font-size:25px}.choices-head{border-top:1px solid var(--line);margin-top:17px;padding-top:16px;margin-bottom:10px}.choices-head p{color:var(--muted);font-size:13px}.card{background:var(--lav);border:1px solid #dcd5ef;transition:transform .12s,background .12s}.card:nth-child(even){background:#f8efdb;border-color:#ebdcb9}.card:not(:disabled):hover{transform:translateY(-2px);border-color:#83709c}.card:disabled{opacity:.5;background:#f6f5f0;border-color:var(--line)}.art{display:block;font-size:31px;line-height:1.15}.actions{margin-top:15px;justify-content:flex-end}.btn{border:1px solid #cad0c3;background:var(--white);border-radius:11px;min-height:40px;padding:7px 13px;font-weight:750;font-size:14px}.btn:hover{background:#eef1e8}.btn.primary{background:var(--green);border-color:var(--green);color:white;padding-inline:16px}.btn.primary:hover{background:#285344}.btn:disabled{opacity:.48}.feedback{padding:10px 12px;border-radius:11px;background:#fff3dd;margin-top:13px;font-size:14px;font-weight:650}.feedback.success{background:#e6efd8;color:#2d4f35}.feedback[hidden]{display:none}dialog{border:1px solid var(--line);border-radius:20px;padding:22px;max-width:480px;width:calc(100% - 32px);background:var(--white);color:var(--ink)}dialog::backdrop{background:#192e27a0}dialog p{margin:12px 0;font-size:15px}dialog h2{font-size:25px}.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.tip{border-left:3px solid #73926f;padding:0 0 0 10px}.skip{position:absolute;top:-100px;left:10px;background:var(--white);padding:10px;z-index:2}.skip:focus{top:10px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:850px){.frame{grid-template-columns:190px minmax(0,1fr);gap:13px;padding-inline:16px}.top{padding-inline:16px}.hero{padding:19px}.activity{padding:14px}.grid{gap:6px}.hero-icon{right:3%}}@media(max-width:620px){.frame{display:flex;flex-direction:column;margin-top:15px}.sidebar{order:2;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px}.sidebar .side-title{grid-column:1/-1;padding-bottom:0}.category{margin-top:9px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero p{max-width:80%}.hero-icon{padding:3px 7px}.slot,.card{min-height:77px}.actions{justify-content:flex-start}.btn{min-height:44px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.top-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}.top-actions .btn{white-space:nowrap}.score-button{background:#e6edda;border-color:#d3dec4}.scenario{margin-bottom:5px}.practice-label{display:inline-flex;align-items:center;gap:7px;margin-right:auto;font-size:13px;font-weight:700;min-height:40px;cursor:pointer}.practice-label input{width:18px;height:18px;accent-color:var(--green)}.score-dialog{max-width:530px}.score-total{background:#e6edda;border-radius:12px;padding:12px 14px;font-weight:800}.score-table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}.score-table th,.score-table td{padding:8px 6px;border-bottom:1px solid var(--line)}.score-table th:last-child,.score-table td:last-child{text-align:right;white-space:nowrap}.score-note{color:var(--muted)}.grid.long{grid-template-columns:repeat(4,minmax(0,1fr))}.slot-status{font-size:11px;color:#79451d}.slot .badge{flex:none}@media(max-width:620px){.grid.long{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:flex-start}.top-actions .btn{font-size:12px;padding-inline:8px}.hero h1{max-width:76%}.practice-label{width:100%}}
+</style>
+</head>
+<body>
+<a class="skip" href="#activity-title">Skip to activity</a>
+<header><div class="top"><div class="brand"><span class="mark" aria-hidden="true">▤</span><div>Step by Step<small>Love Forward ABA</small></div></div><div class="top-actions"><button class="btn score-button" id="open-scores">Session score</button><button class="btn" id="staff">RBT guide</button></div></div></header>
+<div class="frame">
+<nav class="sidebar" id="routines" aria-label="Practice routines"><div class="side-title">Choose a routine</div></nav>
+<main>
+<section class="hero" aria-labelledby="title"><span class="eyebrow" id="group"></span><h1 id="title" tabindex="-1"></h1><p class="scenario" id="scenario" hidden></p><p>Tap the cards in the order you’d do them.</p><span class="hero-icon" id="hero-icon" aria-hidden="true"></span></section>
+<section class="activity" aria-labelledby="activity-title">
+<div class="section-head"><h2 id="activity-title" tabindex="-1">Your sequence</h2><span class="count" id="count"></span></div>
+<div class="grid slots" id="slots" role="group" aria-label="Your sequence"></div>
+<div class="choices-head"><h2>Step cards</h2><p id="instruction">Tap a card to place it. Tap a placed card to remove it.</p></div>
+<div class="grid" id="cards" role="group" aria-label="Shuffled step cards" aria-describedby="instruction"></div>
+<p id="feedback" class="feedback" role="status" tabindex="-1" hidden></p>
+<div class="actions"><label class="practice-label"><input type="checkbox" id="practice">Practice only</label><button class="btn" id="show">Show example</button><button class="btn" id="reset">Start over</button><button class="btn primary" id="check" disabled>Check my order</button></div>
+<p class="sr-only" id="announce" role="status"></p>
+</section>
+</main>
+</div>
+<dialog id="guide" aria-labelledby="guide-title"><div class="dialog-head"><h2 id="guide-title">RBT guide</h2><form method="dialog"><button class="btn" autofocus>Close</button></form></div><p><strong>Run a turn.</strong> Let the learner choose a routine, then invite them to put the cards in order. The learner can answer by tapping or by telling you which card to move.</p><p><strong>Offer support.</strong> Give time to respond. If they want help, ask what would happen first or model the routine with <em>Show example</em>. Select <em>Start over</em> for another practice turn.</p><p><strong>Discuss real-life variations.</strong> Some routines accept multiple orders. Use the scenario and discuss other workable orders with the learner.</p><p class="tip" id="staff-tip"></p><p><strong>Score the first check.</strong> Select <em>Practice only</em> before checking when you want to model or coach a turn without scoring it. Use <em>Start over</em> to begin a fresh trial.</p></dialog>
+<dialog class="score-dialog" id="scores" aria-labelledby="scores-title">
+<div class="dialog-head"><h2 id="scores-title">Session score</h2><form method="dialog"><button class="btn" autofocus>Close</button></form></div>
+<p class="score-total" id="score-total"></p>
+<p id="score-empty">Check a complete sequence to record the first trial.</p>
+<table class="score-table" id="score-table" hidden><thead><tr><th scope="col">Routine</th><th scope="col">Correct / Trials</th><th scope="col">Score</th></tr></thead><tbody id="score-rows"></tbody></table>
+<p class="score-note">Each trial is scored on its first full check. Corrections, examples, and Practice only turns add no trials. Scores stay on this page until it is reloaded or closed.</p>
+</dialog>
+<script>
+const groups = [
+  { name: 'Daily living', routines: [
+    {name:'Morning before school',icon:'🌅',scenario:'It’s a school day. Get ready before heading out.',steps:[
+      ['⏰','Get out of bed'],['🚻','Use the bathroom'],['👕','Get dressed'],['🥣','Eat breakfast'],
+      ['🪥','Brush your teeth'],['🎒','Grab your backpack'],['👟','Put on shoes'],['🚪','Head out when it’s time']
+    ],needs:[[],[0],[0],[0],[0],[0],[0],[1,2,3,4,5,6]],tip:'Ask the learner to describe their own morning. They can arrange the middle steps to match their family’s routine.'},
+    {name:'Wash a load of clothes',icon:'🧺',scenario:'You’re washing a load with an adult nearby.',steps:[
+      ['🧺','Collect the dirty clothes'],['👕','Sort a load to wash'],['🔎','Check and empty pockets'],
+      ['🫧','Put clothes in the washer'],['🧴','Ask an adult to help add detergent'],
+      ['⚙️','Choose the cycle with the adult'],['▶️','Start the washer'],['👂','Wait for the cycle to finish']
+    ],needs:[[],[0],[0],[1,2],[3],[3],[4,5],[6]],tip:'Rehearse with an empty washer and have the adult handle detergent. Match the controls and steps to the family’s machine.'},
+    {name:'Put away clean clothes',icon:'👕',scenario:'The clothes are clean and dry. Put everything where it belongs.',steps:[
+      ['🧺','Bring the clean clothes over'],['👚','Sort by clothing type'],['🧦','Match the socks'],
+      ['🙌','Fold the clothes that go in drawers'],['🧥','Hang clothes that go in the closet'],
+      ['🗄️','Put folded clothes and socks in drawers'],['✅','Check that the basket is empty']
+    ],needs:[[],[0],[1],[1],[1],[2,3],[4,5]],tip:'Use a few real items and the learner’s own drawers or labeled bins. Match, fold, and hang in any workable order.'},
+    {name:'Wash your hands',icon:'🫧',steps:[['🚰','Wet your hands'],['🧴','Add soap'],['🫧','Scrub for 20 seconds'],['💧','Rinse off the soap'],['🧻','Dry your hands']],tip:'Practice at the sink after the activity. Model scrubbing the backs of hands and between fingers.'},
+    {name:'Brush your teeth',icon:'🪥',steps:[['🪥','Get your toothbrush'],['🟢','Put toothpaste on it'],['😁','Brush all sides of your teeth'],['🚰','Spit out the toothpaste'],['💧','Rinse the toothbrush'],['🪥','Put it back']],tip:'Match the wording to the learner’s home routine and the supplies they use.'},
+    {name:'Put on a jacket',icon:'🧥',steps:[['🧥','Pick up your jacket'],['👀','Find the inside and top'],['💪','Slide in one arm'],['🙌','Slide in the other arm'],['🤐','Line up and zip the jacket']],tip:'Either arm can go first. Use the learner’s jacket and adapt the final step for buttons or snaps.'}
+  ]},
+  { name: 'With peers', routines: [
+    {name:'Ask to join a game',icon:'🏀',steps:[['👀','Notice what they’re playing'],['⏸️','Look for a pause'],['👋','Get their attention'],['💬','Ask “Can I play too?”'],['👂','Give them time to answer']],tip:'Role-play both answers after the sequence. If they say no, practice choosing another activity or asking someone else.'},
+    {name:'Invite a peer to play',icon:'🧩',steps:[['🎲','Pick a game to suggest'],['👋','Say hi or wave'],['💬','Ask if they want to play'],['👂','Listen to their answer']],tip:'Model a wave, spoken invitation, or AAC. Practice respecting a peer’s yes, no, or request for more time.'},
+    {name:'Ask for a turn',icon:'🔄',steps:[['👀','Notice whose turn it is'],['💬','Ask for the next turn'],['⏳','Wait for them to finish'],['🎯','Take your turn if they agree']],tip:'Try this with a shared game. If a peer declines, model asking what would work for both players.'},
+    {name:'Choose a different activity',icon:'🎲',scenario:'A peer says they don’t want to play the game you suggested.',steps:[
+      ['👂','Listen to their answer'],['👍','Acknowledge their answer'],['💭','Think of another activity'],
+      ['🎨','Choose something else to do'],['▶️','Get started with your new plan']
+    ],tip:'Let the learner choose a real backup activity. Role-play taking a moment or asking another peer if they prefer.'}
+  ]},
+  { name: 'On your own', routines: [
+    {name:'Pack your backpack',icon:'🎒',steps:[['📋','Check what you need'],['📚','Gather your things'],['🎒','Put them in your bag'],['👀','Check for anything missing'],['🔒','Zip up your bag']],tip:'Use a real packing list and name items the learner actually takes to school.'},
+    {name:'Make a cold snack',icon:'🍎',steps:[['🫧','Wash your hands'],['🍎','Get an apple and a bowl'],['🚰','Rinse the apple'],['🥣','Put the apple in the bowl'],['🧽','Put supplies away and wipe the counter']],tip:'Swap the apple for an available snack that fits the learner’s preferences and family routine.'},
+    {name:'Turn in an assignment',icon:'📄',scenario:'You finished a paper assignment and have to turn it in at school.',steps:[
+      ['📋','Check that the work is complete'],['✍️','Make sure your name is on it'],['📂','Put it in your school folder'],
+      ['🏫','Bring your folder to class'],['📥','Take it out and turn it in']
+    ],needs:[[],[],[0,1],[2],[3]],tip:'Rehearse with a sample worksheet, a folder, and a pretend turn-in bin. Use the teacher’s actual turn-in routine when possible.'},
+    {name:'Find a missing item',icon:'🔍',scenario:'You can’t find your water bottle before leaving.',steps:[
+      ['💭','Think of where you last used it'],['👀','Check that spot'],['🎒','Look in your usual storage spots'],
+      ['💬','Ask for help if it’s still missing'],['📍','Put it in your bag when you find it']
+    ],needs:[[],[0],[],[1,2],[3]],tip:'Set up a pretend search and practice describing the item or where it was last seen. Discuss what to do if it turns up before help is needed.'},
+    {name:'Buy an item at checkout',icon:'🛒',scenario:'You have a shopping list and are paying with cash while an adult comes along.',steps:[
+      ['📝','Find the item on your list'],['🏷️','Check the price with your adult'],['🚶','Join the checkout line'],
+      ['🛍️','Show the cashier your item'],['💵','Pay when the cashier gives the total'],['🧾','Take your item, receipt, and any change']
+    ],tip:'Use play money and practice asking for the total again or getting help if the price exceeds the amount available.'}
+  ]}
+];
+const byId = (id) => document.getElementById(id);
+let groupIndex = 0;
+let routineIndex = 0;
+let deck = [];
+let sequence = [];
+let result = '';
+let trialChecked = false;
+let orderIssues = [];
+const sessionScores = new Map();
+const current = () => groups[groupIndex].routines[routineIndex];
+const speak = (message) => { byId('announce').textContent = message; };
+
+function findOrderIssues(order) {
+  const needs = current().needs;
+  if (!needs) return order.map((id, index) => id !== index);
+  const seen = new Set();
+  return order.map((id) => {
+    const missing = needs[id].some((required) => !seen.has(required));
+    seen.add(id);
+    return missing;
+  });
+}
+
+function scoreLabel(correct, trials) {
+  return trials ? `${Math.round(100 * correct / trials)}%` : '—';
+}
+
+function renderScores() {
+  let total = 0;
+  let correct = 0;
+  const rows = byId('score-rows');
+  rows.replaceChildren();
+  sessionScores.forEach((score, name) => {
+    total += score.trials;
+    correct += score.correct;
+    const row = rows.insertRow();
+    for (const value of [name, `${score.correct} / ${score.trials}`, scoreLabel(score.correct, score.trials)]) {
+      row.insertCell().textContent = value;
+    }
+  });
+  byId('open-scores').textContent = total ? `Session score · ${scoreLabel(correct, total)}` : 'Session score';
+  byId('score-total').textContent = total ? `${scoreLabel(correct, total)} correct · ${correct} of ${total} trials` : 'No scored trials yet';
+  byId('score-empty').hidden = total > 0;
+  byId('score-table').hidden = total === 0;
+}
+
+function shuffledDeck(size) {
+  const order = Array.from({length: size}, (_, index) => index);
+  for (let index = size - 1; index > 0; index--) {
+    const other = Math.floor(Math.random() * (index + 1));
+    [order[index], order[other]] = [order[other], order[index]];
+  }
+  if (!findOrderIssues(order).some(Boolean)) {
+    [order[0], order[size - 1]] = [order[size - 1], order[0]];
+  }
+  return order;
+}
+
+function renderMenu() {
+  groups.forEach((group, gi) => {
+    const section = document.createElement('section');
+    const heading = document.createElement('h2');
+    heading.className = 'category';
+    heading.textContent = group.name;
+    section.append(heading);
+    group.routines.forEach((routine, ri) => {
+      const button = document.createElement('button');
+      button.className = 'routine';
+      button.dataset.routine = `${gi}-${ri}`;
+      const icon = document.createElement('span');
+      icon.setAttribute('aria-hidden', 'true');
+      icon.textContent = routine.icon;
+      button.append(icon, routine.name);
+      button.addEventListener('click', () => {
+        if (groupIndex === gi && routineIndex === ri) return;
+        groupIndex = gi;
+        routineIndex = ri;
+        startRoutine();
+        byId('title').focus();
+      });
+      section.append(button);
+    });
+    byId('routines').append(section);
+  });
+}
+
+function startRoutine() {
+  byId('group').textContent = groups[groupIndex].name;
+  byId('title').textContent = current().name;
+  byId('scenario').textContent = current().scenario ?? '';
+  byId('scenario').hidden = !current().scenario;
+  byId('hero-icon').textContent = current().icon;
+  byId('staff-tip').textContent = current().tip;
+  document.querySelectorAll('[data-routine]').forEach((button) => {
+    button.setAttribute('aria-pressed', String(button.dataset.routine === `${groupIndex}-${routineIndex}`));
+  });
+  sequence = [];
+  result = '';
+  orderIssues = [];
+  trialChecked = false;
+  byId('practice').checked = false;
+  deck = shuffledDeck(current().steps.length);
+  renderBoard();
+}
+
+function stepContent(element, id) {
+  const [emoji, text] = current().steps[id];
+  const icon = document.createElement('span');
+  icon.className = 'art';
+  icon.setAttribute('aria-hidden', 'true');
+  icon.textContent = emoji;
+  element.append(icon, text);
+}
+
+function renderBoard() {
+  const size = deck.length;
+  const locked = result === 'correct' || result === 'example';
+  const slots = byId('slots');
+  const cards = byId('cards');
+  slots.replaceChildren();
+  cards.replaceChildren();
+  [slots, cards].forEach((grid) => {
+    grid.style.setProperty('--columns', size);
+    grid.classList.toggle('long', size > 5);
+  });
+  byId('count').textContent = `${sequence.length} of ${size} placed`;
+  for (let index = 0; index < size; index++) {
+    const id = sequence[index];
+    const filled = id !== undefined;
+    const slot = document.createElement(filled ? 'button' : 'div');
+    slot.className = filled ? 'slot filled' : 'slot';
+    const badge = document.createElement('span');
+    badge.className = 'badge';
+    badge.textContent = index + 1;
+    badge.setAttribute('aria-hidden', 'true');
+    slot.append(badge);
+    if (filled) {
+      stepContent(slot, id);
+      const needsReview = result === 'retry' && orderIssues[index];
+      const checkState = needsReview ? 'Review the order. ' : '';
+      if (needsReview) {
+        slot.classList.add('retry');
+        const status = document.createElement('span');
+        status.className = 'slot-status';
+        status.setAttribute('aria-hidden', 'true');
+        status.textContent = 'Review order';
+        slot.append(status);
+      }
+      slot.setAttribute('aria-label', `Step ${index + 1}: ${current().steps[id][1]}. ${checkState}${locked ? '' : 'Tap to remove.'}`);
+      slot.disabled = locked;
+      slot.addEventListener('click', () => {
+        sequence.splice(index, 1);
+        result = '';
+        renderBoard();
+        byId(`card-${id}`).focus();
+        speak(`${current().steps[id][1]} returned to the step cards.`);
+      });
+    } else {
+      const label = document.createElement('span');
+      label.className = 'empty-text';
+      label.textContent = `Step ${index + 1}`;
+      slot.append(label);
+    }
+    slots.append(slot);
+  }
+  deck.forEach((id) => {
+    const card = document.createElement('button');
+    card.id = `card-${id}`;
+    card.className = 'card';
+    card.disabled = sequence.includes(id) || locked;
+    stepContent(card, id);
+    card.addEventListener('click', () => {
+      sequence.push(id);
+      result = '';
+      renderBoard();
+      const next = deck.slice(deck.indexOf(id) + 1).find((choice) => !sequence.includes(choice)) ?? deck.find((choice) => !sequence.includes(choice));
+      (next === undefined ? byId('check') : byId(`card-${next}`)).focus();
+      speak(`${current().steps[id][1]} placed at step ${sequence.length}.`);
+    });
+    cards.append(card);
+  });
+  const feedback = byId('feedback');
+  feedback.hidden = !result;
+  feedback.classList.toggle('success', locked);
+  const messages = {correct:'You put the steps in order!',retry:'Some steps are out of order. Tap a placed card to put it back, then try again.',example:'Here’s one way to do it. Tap Start over when you’re ready to try.'};
+  feedback.textContent = messages[result] ?? '';
+  byId('practice').disabled = locked || trialChecked;
+  byId('show').disabled = locked;
+  byId('check').disabled = sequence.length !== size || locked;
+}
+
+byId('open-scores').addEventListener('click', () => byId('scores').showModal());
+byId('staff').addEventListener('click', () => byId('guide').showModal());
+byId('reset').addEventListener('click', () => {
+  startRoutine();
+  byId(`card-${deck[0]}`).focus();
+  speak('Cards shuffled. Your sequence is empty.');
+});
+byId('show').addEventListener('click', () => {
+  sequence = current().steps.map((_, index) => index);
+  result = 'example';
+  renderBoard();
+  byId('feedback').focus();
+});
+byId('check').addEventListener('click', () => {
+  orderIssues = findOrderIssues(sequence);
+  const correct = !orderIssues.some(Boolean);
+  if (!trialChecked && !byId('practice').checked) {
+    const score = sessionScores.get(current().name) ?? {correct: 0, trials: 0};
+    score.trials += 1;
+    score.correct += Number(correct);
+    sessionScores.set(current().name, score);
+    renderScores();
+  }
+  trialChecked = true;
+  result = correct ? 'correct' : 'retry';
+  renderBoard();
+  byId('feedback').focus();
+});
+renderMenu();
+renderScores();
+startRoutine();
+</script>
+</body>
+</html>
