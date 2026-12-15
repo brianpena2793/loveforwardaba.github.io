@@ -1,0 +1,18 @@
+/* Careers — extends the site's existing design system. */
+.careers-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:36px;background:var(--cream);border-radius:24px;padding:36px 34px;margin-top:10px}
+.careers-hero h1{font-size:clamp(38px,4.2vw,54px);letter-spacing:-.04em}
+.careers-hero .lead{font-size:18px;max-width:510px}
+.career-hero-art{border-radius:28% 14% 24% 14%;width:100%;background:var(--blush)}
+.career-note{font-size:13px;line-height:1.5;margin-top:12px;max-width:490px}
+.careers-hero .actions .action{gap:12px;text-align:center;max-width:100%}
+.career-roles{padding-block:40px}
+.career-roles .section-heading{margin-bottom:24px}
+.career-role-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:22px}
+.career-role-grid .card{padding:25px 26px}
+.career-primary{background:var(--sage)}
+.career-other{background:#fff}
+.career-role-grid .eyebrow{margin-bottom:10px}
+.career-role-grid h3{font-size:23px;margin-bottom:10px}
+.career-role-grid p:not(.eyebrow){font-size:16px;line-height:1.6}
+@media(max-width:800px){.careers-hero{grid-template-columns:1fr;max-width:650px;padding:30px;gap:26px}.career-hero-art{max-height:360px}.career-role-grid{grid-template-columns:1fr}}
+@media(max-width:580px){.careers-hero{padding:26px 22px}.careers-hero h1{font-size:clamp(35px,10.5vw,50px)}.careers-hero .lead{font-size:17px}.careers-hero .action{width:100%;font-size:14px;padding-inline:12px}.career-roles{padding-block:30px}.career-role-grid .card{padding:22px}.career-role-grid h3{font-size:21px}}
